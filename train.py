@@ -1,4 +1,4 @@
-"""Train DTAmodel and save the checkpoint selected on the validation split."""
+"""Train Cold-DTA and save the checkpoint selected on the validation split."""
 
 import argparse
 from copy import deepcopy

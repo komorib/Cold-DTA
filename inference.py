@@ -1,4 +1,4 @@
-"""Predict affinities from a DTAmodel checkpoint without using labels."""
+"""Predict affinities from a Cold-DTA checkpoint without using labels."""
 
 import argparse
 import csv

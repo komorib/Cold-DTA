@@ -1,4 +1,4 @@
-"""DTAmodel for protein-ligand binding affinity prediction."""
+"""Cold-DTA for protein-ligand binding affinity prediction."""
 
 import torch
 from torch import nn
@@ -20,7 +20,7 @@ class DTAmodel(ComplexEncoder):
     def __init__(self, **kwargs):
         kwargs = {**MODEL_KWARGS, **kwargs}
         if kwargs["layers"] != 4:
-            raise ValueError("DTAmodel requires four geometry blocks")
+            raise ValueError("Cold-DTA requires four geometry blocks")
         # Construct eight blocks before retaining the first four. This preserves
         # the seeded initialization of projections created after the blocks.
         super().__init__(**{**kwargs, "layers": 8})

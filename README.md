@@ -1,6 +1,6 @@
-# DTAmodel
+# Cold-DTA
 
-DTAmodel predicts protein-ligand binding affinity from a bound complex and
+Cold-DTA predicts protein-ligand binding affinity from a bound complex and
 precomputed molecular and protein features. Pocket residues and ligand atoms
 attend to full-chain ESM-2 and MSA Transformer representations. The model
 projects a pooled MoLFormer embedding into one extra key/value token and

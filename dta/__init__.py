@@ -1,1 +1,1 @@
-"""Building blocks for DTAmodel."""
+"""Building blocks for Cold-DTA."""
